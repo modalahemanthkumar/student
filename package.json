@@ -1,0 +1,11 @@
+{
+  "name": "smart-campus-sms",
+  "version": "1.0.0",
+  "description": "Smart Campus - Student Management System (Registration, Attendance, Marks, Faculty Dashboard)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  }
+}
